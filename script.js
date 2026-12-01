@@ -73,7 +73,7 @@ lettersHTML += letterHTML;
 emptyLetterContainer.innerHTML = lettersHTML;
 }
 function getRandomWord(words) {
-var words=["snowman", "snowflake", "gingerbread", "reindeer", "santa", "elf", "stockings", "presents", "cookies"];
+var words=["snowman", "gingerbread", "reindeer", "santa", "elf", "stockings", "presents"];
 var randomIndex = Math.floor(Math.random() * words.length);
 var randomWord = words[randomIndex];
 return randomWord;
