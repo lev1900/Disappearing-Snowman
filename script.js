@@ -56,9 +56,7 @@ return hasMatch;
 function removeSnowmanPart() {
 var snowmanPart = snowmanParts.shift();
 var partsToRemove = document.querySelectorAll(snowmanPart);
-partsToRemove.forEach(partToRemove =>{
-partToRemove.remove();
-})
+partsToRemove.forEach(partToRemove =>{partToRemove.remove();})
 }
 
 function generateHiddenWord(word) {
@@ -81,3 +79,6 @@ var randomWord = words[randomIndex];
 return randomWord;
 }
 console.log(getRandomWord());
+
+console.log(checkForWinner());
+console.log(checkForLoser());
